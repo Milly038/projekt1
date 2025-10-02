@@ -1,0 +1,24 @@
+city,country,temperature,condition,humidity,wind_speed,icon
+New York,US,22,Clear sky,60,3.5,01d
+London,GB,18,Few clouds,70,4.2,02d
+Paris,FR,20,Scattered clouds,65,2.9,03d
+Tokyo,JP,25,Light rain,80,5.1,10d
+Sydney,AU,15,Sunny,55,3.0,01d
+Moscow,RU,5,Snow,85,2.5,13d
+Rio de Janeiro,BR,28,Sunny,70,3.2,01d
+Cape Town,ZA,18,Clear sky,60,4.0,01d
+Toronto,CA,16,Rain,75,3.6,09d
+Beijing,CN,24,Haze,60,2.8,50d
+Mexico City,MX,21,Clear sky,50,3.0,01d
+Bangkok,TH,30,Thunderstorm,85,4.7,11d
+Berlin,DE,17,Cloudy,68,3.1,03d
+Dubai,AE,40,Sunny,20,5.0,01d
+Singapore,SG,31,Showers,90,5.5,09d
+Buenos Aires,AR,19,Clear sky,55,3.8,01d
+Lagos,NG,29,Thunderstorm,75,4.0,11d
+Rome,IT,22,Few clouds,65,2.9,02d
+Istanbul,TR,20,Clear sky,70,3.2,01d
+Seoul,KR,23,Scattered clouds,60,3.5,03d
+Pristina,XK,19,Clear sky,60,3.1,01d
+Tirana,AL,21,Few clouds,55,3.3,02d
+Los Angelos,US,18,Few clouds,65,4.2,06d
